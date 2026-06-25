@@ -77,7 +77,7 @@
 
 ## 📫 Connect With Me
 
-- LinkedIn: Add Your LinkedIn Link
+- LinkedIn: https://linkedin.com/in/abiya-mariyam-alex-229b2b29a
 - Email: abiyama329@gmail.com
 
 ---
